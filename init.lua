@@ -1393,10 +1393,10 @@ local function qf_nav(direction)
   end
 end
 
-vim.keymap.set('n', '<C-d>', function()
+vim.keymap.set('n', '<CA-j>', function()
   qf_nav 'down'
 end, { desc = 'Next qf/loc item' })
-vim.keymap.set('n', '<C-u>', function()
+vim.keymap.set('n', '<CA-k>', function()
   qf_nav 'up'
 end, { desc = 'Prev qf/loc item' })
 
