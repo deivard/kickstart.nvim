@@ -1407,3 +1407,6 @@ vim.keymap.set(
   { desc = 'Toggle a collection of Gitsigns diff functionality' }
 )
 vim.keymap.set('n', '<leader>hb', ':Gitsigns blame_line<CR>', { desc = 'Blame Line' })
+
+vim.keymap.set('n', '<leader>nt', ':Noice telescope<CR>', { desc = 'Noice telescope' })
+vim.keymap.set('n', '<leader>nl', ':Noice last<CR>', { desc = 'Noice last' })
